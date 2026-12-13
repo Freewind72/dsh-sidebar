@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-sidebar-plugin-fold",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "Collect the extra plugin panel icons in the left sidebar into the More menu.",
@@ -19,7 +19,7 @@
     "icon.svg"
   ],
   "engines": {
-    "dsh": "^0.2.2-rc.5"
+    "dsh": "^0.3.0-rc.1"
   },
   "dsh": {
     "bundle": {
