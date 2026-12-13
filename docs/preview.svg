@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+
+  <!-- Left sidebar column -->
+  <rect x="48" y="36" width="118" height="228" rx="16" fill="#ffffff" stroke="#d6dde7" stroke-width="2"/>
+  <rect x="70" y="58" width="26" height="26" rx="7" fill="#c7d2e0"/>
+  <rect x="70" y="96" width="26" height="26" rx="7" fill="#d7dfe9"/>
+  <rect x="70" y="134" width="26" height="26" rx="7" fill="#d7dfe9"/>
+  <rect x="70" y="172" width="26" height="26" rx="7" fill="#d7dfe9"/>
+  <rect x="70" y="210" width="26" height="26" rx="7" fill="#d7dfe9"/>
+
+  <!-- Arrow -->
+  <path d="M196 150h52" fill="none" stroke="#9aa8ba" stroke-width="3" stroke-linecap="round"/>
+  <path d="M240 142l12 8-12 8" fill="none" stroke="#9aa8ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- More menu card -->
+  <rect x="286" y="64" width="300" height="172" rx="14" fill="#ffffff" stroke="#d6dde7" stroke-width="2"/>
+  <rect x="308" y="86" width="20" height="20" rx="5" fill="#c7d2e0"/>
+  <rect x="340" y="92" width="120" height="8" rx="4" fill="#d6dde7"/>
+  <rect x="308" y="122" width="20" height="20" rx="5" fill="#d7dfe9"/>
+  <rect x="340" y="128" width="150" height="8" rx="4" fill="#e0e5ed"/>
+  <rect x="308" y="158" width="20" height="20" rx="5" fill="#d7dfe9"/>
+  <rect x="340" y="164" width="96" height="8" rx="4" fill="#e0e5ed"/>
+  <rect x="308" y="194" width="20" height="20" rx="5" fill="#d7dfe9"/>
+  <rect x="340" y="200" width="132" height="8" rx="4" fill="#e0e5ed"/>
+
+  <!-- hint dots on the sidebar More slot -->
+  <circle cx="83" cy="113" r="2.6" fill="#8b98a9"/>
+  <circle cx="83" cy="151" r="2.6" fill="#8b98a9"/>
+  <circle cx="83" cy="189" r="2.6" fill="#8b98a9"/>
+</svg>

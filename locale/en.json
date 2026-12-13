@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar plugin fold",
+    "description": "Automatically collects the extra plugin panel icons in the left sidebar into the built-in More menu, leaving only the main entry in the sidebar. The fold runs on every page load, so a refresh stays clean too. Every folded plugin panel stays reachable from More, and a row's pin action brings that panel back to the sidebar for the rest of the session. If a load did not fold (for example the sidebar was collapsed), expanding the sidebar or opening More once applies it.",
+    "detail": "docs/DETAIL.md"
+  }
+}

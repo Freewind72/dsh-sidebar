@@ -1,0 +1,3 @@
+- insert:
+    - id: sidebar-plugin-fold
+      name: '@local/dsh-sidebar-plugin-fold'
